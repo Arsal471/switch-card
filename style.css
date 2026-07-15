@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #f0f2f5;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 20px;
+  transition: 0.3s;
+}
+
+body.dark {
+  background-color: #1a1a2e;
+}
+
+.theme-btn {
+  align-self: flex-start;
+  padding: 10px 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #333;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 40px;
+}
+
+.theme-btn:hover {
+  background-color: #e8e8e8;
+}
+
+body.dark .theme-btn {
+  background-color: #2a2a4a;
+  color: #e0e0f0;
+  border-color: #4a4a6a;
+}
+
+/* card */
+.card {
+  background-color: #fff;
+  border-radius: 12px;
+  width: 320px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 35px rgba(0,0,0,0.18);
+}
+
+body.dark .card {
+  background-color: #24244a;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+.card-img {
+  width: 100%;
+  height: 180px;
+  background: linear-gradient(135deg, #4f8ef7, #1a56db);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.card-icon {
+  font-size: 52px;
+}
+
+.card-img-label {
+  font-size: 13px;
+  color: rgba(255,255,255,0.8);
+  font-weight: 600;
+}
+
+.card-body {
+  padding: 22px 20px;
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 10px;
+}
+
+body.dark .card-title {
+  color: #e8e8ff;
+}
+
+.card-desc {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 22px;
+}
+
+body.dark .card-desc {
+  color: #a0a0c0;
+}
+
+.apply-btn {
+  width: 100%;
+  padding: 11px 0;
+  border: none;
+  border-radius: 8px;
+  background-color: #1a56db;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.apply-btn:hover:not(:disabled) {
+  background-color: #1444b8;
+}
+
+.apply-btn.applied {
+  background-color: #16a34a;
+  cursor: not-allowed;
+  opacity: 0.85;
+}
+
+body.dark .apply-btn {
+  background-color: #4f6ef7;
+}
+
+body.dark .apply-btn.applied {
+  background-color: #15803d;
+}
